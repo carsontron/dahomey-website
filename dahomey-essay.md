@@ -116,7 +116,7 @@ During the first period, the database contains 376 voyages associated with Whyda
 
 During the second period, however, the database contains only 147 voyages associated with Whydah, with approximately 56,000 recorded embarkations.
 
-This represents a decrease of approximately 58 percent in the number of enslaved people recorded as embarking on these voyages (SlaveVoyages 2026, author's calculations).
+This represents a decrease of approximately 58 percent in the number of enslaved people recorded as embarking on these voyages (SlaveVoyages 2026).
 
 What makes these findings particularly interesting is that some neighboring ports experienced an increase in recorded trading activity during these same periods.
 
