@@ -161,3 +161,20 @@ Ultimately, the relationship between warfare and the Atlantic slave trade involv
 Dahomey's expansion demonstrates how participation in the Atlantic slave trade could contribute to the development of an individual African kingdom while simultaneously destabilizing surrounding societies and subjecting thousands of people to enslavement.
 
 Understanding this relationship requires us to recognize both the influence of European commercial demand and the political agency of African rulers without overlooking the experiences of the people whose captivity made this system possible.
+
+
+## Works Cited
+
+Bosman, Willem. *A New and Accurate Description of the Coast of Guinea, Divided into the Gold, the Slave, and the Ivory Coasts*. London, 1705.
+
+Dalzel, Archibald. *The History of Dahomy, an Inland Kingdom of Africa: Compiled from Authentic Memoirs; with an Introduction and Notes*. London, 1793.
+
+Hacker, Barton C. “Firearms, Horses, and Slave Soldiers: The Military History of African Slavery.” *ICON: Journal of the International Committee for the History of Technology*, vol. 14, 2008, pp. 60–81.
+
+Law, Robin. “Dahomey and the Slave Trade: Reflections on the Historiography of the Rise of Dahomey.” *The Journal of African History*, vol. 27, no. 2, 1986, pp. 237–267.
+
+Snelgrave, William. *A New Account of Some Parts of Guinea, and the Slave-Trade*. London, printed for James, John, and Paul Knapton, 1734.
+
+SlaveVoyages. *The Trans-Atlantic Slave Trade Database*. SlaveVoyages, https://www.slavevoyages.org/. Accessed 15 Dec. 2026.
+
+Thornton, John K. *Warfare in Atlantic Africa, 1500–1800*. UCL Press, 1999.
